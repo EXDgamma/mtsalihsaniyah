@@ -23,9 +23,10 @@
     ["Anggraini Puspitasari, S.Pd.", "Bahasa Indonesia", "", ""],
     ["Risky Widia Wulandari, S.Pd.", "Bahasa Inggris", "Wali Kelas", "risky-widia-wulandari"],
     ["Muhammad Al Fajri, S.Pd.", "Informatika", "Kepala Lab Komputer, Wali Kelas", "muhammad-al-fajri"],
-    ["M. Ali Sobri, S.Pd.", "Bahasa Arab, Muatan Lokal", "", ""],
+    ["M. Ali Sobri, S.Pd.", "Bahasa Arab, Muatan Lokal", "", "ali-sobri"],
     ["Kosirin, S.Ag., M.Pd.", "IPS", "", ""],
     ["Guru Ayyub, S.Pd.I.", "Tahsin", "", ""]
+    ["Nureza Rafiqa, S.Ag.", "Tahfiz", "", "nureza-rafiqa"]
   ];
   // [jabatan, nama] — foto diambil otomatis dari daftar GURU
   var STRUKTUR = [
