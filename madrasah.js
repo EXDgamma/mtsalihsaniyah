@@ -25,7 +25,7 @@
     ["Muhammad Al Fajri, S.Pd.", "Informatika", "Kepala Lab Komputer, Wali Kelas", "muhammad-al-fajri"],
     ["M. Ali Sobri, S.Pd.", "Bahasa Arab, Muatan Lokal", "", "ali-sobri"],
     ["Kosirin, S.Ag., M.Pd.", "IPS", "", ""],
-    ["Guru Ayyub, S.Pd.I.", "Tahsin", "", ""]
+    ["Guru Ayyub, S.Pd.I.", "Tahsin", "", ""],
     ["Nureza Rafiqa, S.Ag.", "Tahfiz", "", "nureza-rafiqa"]
   ];
   // [jabatan, nama] — foto diambil otomatis dari daftar GURU
